@@ -1,0 +1,14 @@
+﻿# Virtual environments & Python cache
+.venv/
+.venv-1/
+venv/
+venv1/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Raw dataset (11.86 MB; see README.md for source & placement)
+data/
+
+# Submission archives
+*.zip
